@@ -1,6 +1,6 @@
 # Plant-Species-Image-Classification
 
-## ***** A. PROJECT OVERVIEW *****
+# ***** A. PROJECT OVERVIEW *****
 ● Brief description of the project
 
 This initiative utilizes Teachable Machine to develop an image recognition system capable of distinguishing various plant species. By analyzing labeled data, the system identifies distinct botanical characteristics and visual patterns to categorize plants. Once the training phase is complete, the model can identify new images and supply real-time probability scores for each classification.
@@ -8,3 +8,8 @@ This initiative utilizes Teachable Machine to develop an image recognition syste
 ● Purpose of the image classification model
 
 The primary objective of this model is to streamline plant identification using automated image processing. By identifying specific physical traits and patterns, it serves as a precise digital resource for differentiating between species and reducing the risk of human error in identification.
+
+# ***** B. PLANT SPECIES SECTION *****
+
+20 HERBS 
+## 
