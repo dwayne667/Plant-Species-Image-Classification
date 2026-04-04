@@ -12,4 +12,6 @@ The primary objective of this model is to streamline plant identification using 
 # ***** B. PLANT SPECIES SECTION *****
 
 20 HERBS 
-## 
+## YERBA BUENA
+# ![YERBA BUENA](https://github.com/user-attachments/assets/08ac460e-2186-4869-b817-f3a468c8aaba)
+
