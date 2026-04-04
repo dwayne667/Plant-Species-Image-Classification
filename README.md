@@ -15,3 +15,9 @@ The primary objective of this model is to streamline plant identification using 
 ## YERBA BUENA
 # ![YERBA BUENA](https://github.com/user-attachments/assets/08ac460e-2186-4869-b817-f3a468c8aaba)
 
+Common Name: Peppermint, Spearmint, or Marsh Mint
+
+Scientific Name: Clinopodium Douglasii
+
+Description: A sprawling, aromatic herb belonging to the mint family. It is easily identified by its small, oval, serrated leaves that grow in opposite pairs along a creeping stem. In the Philippines, it is a well-known medicinal plant primarily used for its analgesic properties to relieve pain, such as headaches and toothaches, and for its refreshing, minty scent in herbal teas.
+
