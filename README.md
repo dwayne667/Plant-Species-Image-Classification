@@ -1,5 +1,7 @@
 # Plant-Species-Image-Classification
 
+## LINK OF 20 PLANT SPECIES IMAGES: https://drive.google.com/drive/folders/1-LNikanTVxL_Rz3jN7jUkffZtsTjYU0J?usp=sharing
+
 # ***** A. PROJECT OVERVIEW *****
 ● Brief description of the project
 
@@ -213,24 +215,43 @@ Description: A fast-growing, perennial creeping vine that belongs to the sunflow
 
 
 1.Yerba Buena: 250
+
 2.Paragis: 250
+
 3.Hagunoy: 250
+
 4.Turmiric: 250
+
 5.Mansanitas: 250
+
 6.Mayana: 250
+
 7.Tuba-Tuba: 250
+
 8.Pansit-Pansitan: 250
+
 9.Ginger: 250
+
 10.Makahiya: 250
+
 11.Hilbas: 250
+
 12.Sambong: 250
+
 13.Saluyot: 250
+
 14.Katakata: 250
+
 15.Yahong-Yahong: 250
+
 16.Sambang: 250
+
 17.Niyog-niyogan: 250
+
 18.Lagundi: 250
+
 19.Garlic: 250
+
 20.Bitter Vines: 250
 
 
@@ -255,43 +276,62 @@ Description: A fast-growing, perennial creeping vine that belongs to the sunflow
 # *****E. Model Testing*****
 
 
-## TEST 1
+## *TEST 1*
 # BITTER VINES 
 <img width="605" height="356" alt="BITTERVINES" src="https://github.com/user-attachments/assets/b8dea87c-dd9f-46f7-bbe4-4cce2459d11b" />
 
-## TEST 2
+## *TEST 2*
 # HAGUNOY
 <img width="671" height="434" alt="HAGUNOY SS" src="https://github.com/user-attachments/assets/af1c4dda-3aaa-4b79-bc5d-cea51cc701be" />
 
-## TEST 3
+## *TEST 3*
 # MAKAHIYA 
 <img width="543" height="443" alt="MAKAHIYA SS" src="https://github.com/user-attachments/assets/11d68199-602e-4e78-8665-758b210d9aaf" />
 
-## TEST 4 
+## *TEST 4* 
 # MANSANITAS
 <img width="547" height="437" alt="MANSANITAS" src="https://github.com/user-attachments/assets/4aba01fa-3697-4bc6-875d-2078693aa433" />
 
-## TEST 5 
+## *TEST 5* 
 # NIYOGNIYOGAN
 <img width="406" height="307" alt="NIYOGNIYOGAN" src="https://github.com/user-attachments/assets/f34aaba3-e2b9-415a-b6da-6f8396618e02" />
 
-## TEST 6
+## *TEST 6*
 # PANSITPANSITAN
 <img width="365" height="330" alt="PANSITPANSITAN" src="https://github.com/user-attachments/assets/7b734d80-14f1-4ba9-ac20-01cd589a072f" />
 
-## TEST 7
+## *TEST 7*
 # PARAGIS
 <img width="387" height="331" alt="PARAGIS" src="https://github.com/user-attachments/assets/ddbd8f6c-4f07-450e-ab21-656bed05c89e" />
 
-## TEST 8
+## *TEST 8*
 # SALUYOT
 <img width="397" height="337" alt="SALUYOT" src="https://github.com/user-attachments/assets/feeeafb6-9182-4060-8504-0fe90d853470" />
 
-## TEST 9
-# TU7BATUBA
+## *TEST 9*
+# TUBATUBA
 <img width="399" height="369" alt="TUBATUBA" src="https://github.com/user-attachments/assets/ec35422e-2997-4fb9-9e78-18a339886f75" />
 
-## TEST 10 
+## *TEST 10*
 # YAHONG YAHONG
 <img width="446" height="399" alt="YAHONGYAHONG" src="https://github.com/user-attachments/assets/67e8e62e-173c-4acf-bcb0-d05efd2b4cff" />
 
+
+# *****Reflection Questions*****
+
+## 1. **How did the number of images per class affect your model’s accuracy?**
+   The number of images per class greatly affected the model’s accuracy because having more images helped the model learn the important features of each plant species. In this project, each class contained 250 image samples, which provided enough data for the model to recognize patterns and improve classification performance. Balanced datasets also prevented the model from becoming biased toward certain classes. As a result, many plant species achieved high accuracy scores such as NIYOGNIYOGAN and SAMBONG with 1.00 accuracy.
+
+## 2. **Which plant species were most commonly misclassified and why?**
+   The most commonly misclassified plant species were HILBAS (0.13 accuracy) and KATAKATA (0.08 accuracy). These plants were likely misclassified because their leaf shapes, colors, and textures were visually similar to other plant species in the dataset. Another possible reason is inconsistent image quality, lighting conditions, background noise, or insufficient variation in the training images. Similar-looking medicinal plants can confuse the model, especially when the distinguishing features are small or unclear.
+
+## 3. **How did changing the epochs, batch size, or learning rate affect the training results?**
+   Changing the training parameters significantly affected the model’s performance. Increasing the epochs to 50 allowed the model to train longer and improve its learning accuracy. The batch size of 16 provided a balance between training speed and stable learning. Meanwhile, the learning rate of 0.001 helped the model update weights gradually without overshooting important patterns. If the learning rate were too high, the model could become unstable, while too few epochs could lead to underfitting and lower accuracy.
+
+## 4. **What challenges did you encounter during dataset collection and labeling?**
+   Several challenges were encountered during dataset collection and labeling. First, gathering enough clear and diverse images for each plant species required significant time and effort. Some images had inconsistent lighting, angles, and backgrounds, which affected data quality. Another challenge was correctly labeling the plant species since some medicinal plants have very similar appearances. Organizing and balancing the dataset was also difficult because each class needed an equal number of samples to avoid bias during training.
+
+## 5. **If you were to improve your model, what specific changes would you make and why?**
+   If the model were to be improved, several changes could be made. First, adding more high-quality and diverse images for low-performing classes such as HILBAS and KATAKATA would help the model learn better distinguishing features. Second, applying data augmentation techniques such as rotation, flipping, zooming, and brightness adjustment could improve generalization. Third, using a more advanced pre-trained model like MobileNetV2 or EfficientNet may increase accuracy and feature extraction performance. Lastly, fine-tuning hyperparameters such as epochs, batch size, and learning rate could further optimize the model’s training results.
+
+# THANK YOU
