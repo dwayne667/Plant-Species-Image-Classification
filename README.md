@@ -122,4 +122,176 @@ Scientific Name: Blumea balsamifera
 
 Description: A tall, hairy, half-woody herb that emits a strong camphor-like odor. The leaves are soft and serrated. In traditional medicine, it is highly valued as a diuretic and for its ability to help dissolve kidney stones.
 
+## 13.SALUYOT
+# <img width="224" height="224" alt="212" src="https://github.com/user-attachments/assets/b9f8c3dd-7a3b-499b-9c94-800f8d061103" />
+
+Common Name: Saluyot
+
+Scientific Name: Corchorus olitorius
+
+Description: A tall, leafy vegetable characterized by its slightly serrated leaves with distinct "tails" at the base. When cooked, the leaves have a mucilaginous (slimy) texture. It is highly nutritious and rich in antioxidants.
+
+
+## 14.KATAKATA
+# <img width="224" height="224" alt="128" src="https://github.com/user-attachments/assets/3a8cecbb-b22c-4b2c-8cc4-90c4f8bebcca" />
+
+Common Name: Katakataka
+
+Scientific Name: Bryophyllum pinnatum
+
+Description: A succulent plant recognizable by its thick, scalloped, fleshy leaves. It is often called the "Life Plant" because new plantlets can sprout from the edges of a single leaf even after it is detached. It is traditionally used as a poultice for wounds, burns, and to relieve headaches.
+
+## 15.YAHONGYAHONG
+# <img width="224" height="224" alt="195" src="https://github.com/user-attachments/assets/00c9a25f-5cca-4114-9834-39f273372335" />
+
+Common Name: Gotu Kola 
+
+Scientific Name: Centella asiatica
+
+Description:
+A low-creeping herb with small, fan-shaped or kidney-shaped leaves that look like tiny bowls (yahong). It grows in moist, shady areas and spreads along the ground via runners.
+
+## 16.SAMBANG
+# <img width="224" height="224" alt="235" src="https://github.com/user-attachments/assets/2511904b-2333-4ab3-82cb-26cbc30bfd89" />
+
+Common Name: Sambang 
+
+Scientific Name: Hemigraphis alternata
+
+Description: A low-creeping herb often used as groundcover. It is striking for its metallic, silvery-purple leaves that are deep red underneath. It is traditionally used to promote wound healing and check bleeding.
+
+## 17.NIYOGNIYOGAN
+# <img width="224" height="224" alt="176" src="https://github.com/user-attachments/assets/822fecd3-7a2d-4914-8ac3-608e661185cc" />
+
+Common Name: Chinese Honeysuckle, Rangoon Creeper, or Yesterday, Today, and Tomorrow
+
+Scientific Name: Combretum indicum
+
+Description: A vigorous climbing shrub or woody vine characterized by its oblong, pointed leaves and beautiful clusters of fragrant, tubular flowers. These flowers are unique because they change color as they mature—starting white, turning pink, and finally deepening into a dark red. In Philippine traditional medicine, the dried seeds are widely known for their anthelmintic properties, commonly used to expel intestinal worms.
+
+## 18.LAGUNDI
+# <img width="224" height="224" alt="64" src="https://github.com/user-attachments/assets/7afea984-2055-4e72-8f00-6536f9ee5ee7" />
+
+Common Name: Lagundi
+
+Scientific Name: Vitex negundo
+
+Description: A large shrub with distinct finger-like (palmate) leaves, usually composed of five leaflets. It produces small blue to lavender flowers. It is one of the most clinically validated medicinal plants, widely used as a cough remedy and anti-asthma medication.
+
+## 19.GARLIC
+# <img width="224" height="224" alt="164" src="https://github.com/user-attachments/assets/821ada05-3dab-4d69-88f2-6a128e1f6ea0" />
+
+Common Name: Bawang
+
+Scientific Name: Allium sativum
+
+Description:
+A low-growing bulbous herb with long, flat, grass-like leaves. It is famous for its pungent white bulb made of several cloves held together by a papery skin.
+
+## 20.BITTER VINES
+# <img width="224" height="224" alt="201" src="https://github.com/user-attachments/assets/50aa06eb-47ec-4af2-90d5-637edeb90ef6" />
+
+Common Name: Bittervine (locally known as Hagonoy in some regions)
+
+Scientific Name: Mikania micrantha
+
+Description: A fast-growing, perennial creeping vine that belongs to the sunflower family. It is easily identified by its heart-shaped leaves and dense clusters of small, white to greenish flowers. While often considered an invasive "mile-a-minute" weed, it is used in traditional medicine for its ability to stop bleeding from minor cuts (hemostatic property) and for its antimicrobial and analgesic effects on skin itches and wounds.
+
+
+# *****C. Model Training Details*****
+
+
+## Epochs: 50
+
+##  Batch Size: 16
+
+## Learning Rate: 0.001
+
+
+
+# Number of Images per Class
+
+
+1.Yerba Buena: 250
+2.Paragis: 250
+3.Hagunoy: 250
+4.Turmiric: 250
+5.Mansanitas: 250
+6.Mayana: 250
+7.Tuba-Tuba: 250
+8.Pansit-Pansitan: 250
+9.Ginger: 250
+10.Makahiya: 250
+11.Hilbas: 250
+12.Sambong: 250
+13.Saluyot: 250
+14.Katakata: 250
+15.Yahong-Yahong: 250
+16.Sambang: 250
+17.Niyog-niyogan: 250
+18.Lagundi: 250
+19.Garlic: 250
+20.Bitter Vines: 250
+
+
+# *****D. Model Evaluation*****
+
+## Confusion matrix
+
+<img width="182" height="384" alt="CONFUSION 111" src="https://github.com/user-attachments/assets/679df489-b344-4b18-a9d4-450e8f3907ce" />
+
+<img width="157" height="346" alt="CONFUSION 222" src="https://github.com/user-attachments/assets/6e05370d-c03a-4606-ae00-c66c01555466" />
+
+<img width="160" height="355" alt="CONFUSION 333" src="https://github.com/user-attachments/assets/ce841c9e-345a-45b2-93be-5c5c74b35ceb" />
+
+
+
+## ACCURACY PER CLASS
+<img width="179" height="379" alt="ACCURACY" src="https://github.com/user-attachments/assets/06578bea-3b69-4f2b-ae4e-25d2ece98b1f" />
+
+## ACUURACY PER EPOCH AND LOSS PER EPOCH
+<img width="181" height="315" alt="ACCURACY PR CLASS" src="https://github.com/user-attachments/assets/19f3588e-a9ea-436d-932d-8fba6d675c2f" />OY
+
+# *****E. Model Testing*****
+
+
+## TEST 1
+# BITTER VINES 
+<img width="605" height="356" alt="BITTERVINES" src="https://github.com/user-attachments/assets/b8dea87c-dd9f-46f7-bbe4-4cce2459d11b" />
+
+## TEST 2
+# HAGUNOY
+<img width="671" height="434" alt="HAGUNOY SS" src="https://github.com/user-attachments/assets/af1c4dda-3aaa-4b79-bc5d-cea51cc701be" />
+
+## TEST 3
+# MAKAHIYA 
+<img width="543" height="443" alt="MAKAHIYA SS" src="https://github.com/user-attachments/assets/11d68199-602e-4e78-8665-758b210d9aaf" />
+
+## TEST 4 
+# MANSANITAS
+<img width="547" height="437" alt="MANSANITAS" src="https://github.com/user-attachments/assets/4aba01fa-3697-4bc6-875d-2078693aa433" />
+
+## TEST 5 
+# NIYOGNIYOGAN
+<img width="406" height="307" alt="NIYOGNIYOGAN" src="https://github.com/user-attachments/assets/f34aaba3-e2b9-415a-b6da-6f8396618e02" />
+
+## TEST 6
+# PANSITPANSITAN
+<img width="365" height="330" alt="PANSITPANSITAN" src="https://github.com/user-attachments/assets/7b734d80-14f1-4ba9-ac20-01cd589a072f" />
+
+## TEST 7
+# PARAGIS
+<img width="387" height="331" alt="PARAGIS" src="https://github.com/user-attachments/assets/ddbd8f6c-4f07-450e-ab21-656bed05c89e" />
+
+## TEST 8
+# SALUYOT
+<img width="397" height="337" alt="SALUYOT" src="https://github.com/user-attachments/assets/feeeafb6-9182-4060-8504-0fe90d853470" />
+
+## TEST 9
+# TU7BATUBA
+<img width="399" height="369" alt="TUBATUBA" src="https://github.com/user-attachments/assets/ec35422e-2997-4fb9-9e78-18a339886f75" />
+
+## TEST 10 
+# YAHONG YAHONG
+<img width="446" height="399" alt="YAHONGYAHONG" src="https://github.com/user-attachments/assets/67e8e62e-173c-4acf-bcb0-d05efd2b4cff" />
 
