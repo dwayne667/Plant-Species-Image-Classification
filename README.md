@@ -114,7 +114,7 @@ Scientific Name: Artemisia vulgaris
 Description: Also known as Mugwort, this is an erect perennial herb with deeply lobed, aromatic leaves that are green on top and silvery-white underneath. It is frequently used in folk medicine to regulate menstruation and ease digestive discomfort.
 
 ## 12 SAMBONG
-# ("https://github.com/user-attachments/assets/5b4f62f8-0ef3-477d-b18e-38a16eb02afc)
+# !(https://github.com/user-attachments/assets/5b4f62f8-0ef3-477d-b18e-38a16eb02afc)
 
 Common Name: Sambong
 
