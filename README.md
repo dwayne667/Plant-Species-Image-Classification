@@ -334,4 +334,4 @@ Description: A fast-growing, perennial creeping vine that belongs to the sunflow
 ## 5. **If you were to improve your model, what specific changes would you make and why?**
    If the model were to be improved, several changes could be made. First, adding more high-quality and diverse images for low-performing classes such as HILBAS and KATAKATA would help the model learn better distinguishing features. Second, applying data augmentation techniques such as rotation, flipping, zooming, and brightness adjustment could improve generalization. Third, using a more advanced pre-trained model like MobileNetV2 or EfficientNet may increase accuracy and feature extraction performance. Lastly, fine-tuning hyperparameters such as epochs, batch size, and learning rate could further optimize the model’s training results.
 
-# THANK YOU
+#                                                              THANK YOU
